@@ -1,0 +1,11 @@
+torch==2.1.2          # CUDA 12.1 wheels if GPU
+transformers==4.36.2
+accelerate==0.25.0
+sentencepiece==0.1.99
+safetensors==0.4.3
+datasets==2.16.1
+evaluate==0.4.1
+rouge-score==0.1.2
+numpy==1.26.4         # IMPORTANT: avoids the NumPy 2.x ABI clash
+tqdm==4.66.4
+faiss-gpu-cu12==1.8.0.2
