@@ -235,7 +235,7 @@ def keygraph_generate(model, tokenizer, prompt_str: str, kg_cfg: KeygraphCacheCo
 
 def main():
     parser = argparse.ArgumentParser(description="GovReport eval: Base vs KeyGraph with VRAM + (optional) cluster dumps")
-    parser.add_argument("--model", type=str, default="TinyLlama/TinyLlama-1.1B-Chat-v1.0")
+    parser.add_argument("--model", type=str, default="togethercomputer/Llama-2-7B-32K-Instruct")
     parser.add_argument("--split", type=str, default="test")
     parser.add_argument("--num-examples", type=int, default=25)
     parser.add_argument("--max-source-tokens", type=int, default=1536, help="0 => auto-fit to context")
